@@ -1,23 +1,23 @@
-## Bu dosya workshop başında .gitignore'da durur ve tamamı yorum satırıdır.
-## Bir aşamayı açmak için o aşamanın satırlarını seç ve Cmd+/ ile yorumdan çıkar.
+# Bu dosya workshop başında .gitignore'da durur ve tamamı yorum satırıdır.
+# Bir aşamayı açmak için o aşamanın satırlarını seç ve Cmd+/ ile yorumdan çıkar.
 
-## ---------- 1. AŞAMA: test (Blok 6) ----------
-# name: CI
-#
-# on: pull_request
-#
-# jobs:
-#   test:
-#     runs-on: ubuntu-latest
-#     steps:
-#       - uses: actions/checkout@v6
-#       - uses: actions/setup-go@v6
-#         with:
-#           go-version-file: go.mod
-#       - run: go test ./...
+# ---------- 1. AŞAMA: test (Blok 6) ----------
+ name: CI
 
-## ---------- 2. AŞAMA: claude (Blok 7) ----------
-#
+ on: pull_request
+
+ jobs:
+   test:
+     runs-on: ubuntu-latest
+     steps:
+       - uses: actions/checkout@v6
+       - uses: actions/setup-go@v6
+         with:
+           go-version-file: go.mod
+       - run: go test ./...
+
+# ---------- 2. AŞAMA: claude (Blok 7) ----------
+
 #   claude:
 #     needs: test
 #     runs-on: ubuntu-latest
