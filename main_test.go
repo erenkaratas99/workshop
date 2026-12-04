@@ -26,7 +26,7 @@ func TestMainOutput(t *testing.T) {
 	}
 
 	got := buf.String()
-	want := "micheal jordan ahmet\n"
+	want := "micheal jordan eren\n"
 	if got != want {
 		t.Errorf("çıktı yanlış: got %q, want %q", got, want)
 	}
