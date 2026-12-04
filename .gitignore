@@ -1,0 +1,10 @@
+# IDE ve yardımcı araç klasörleri
+.idea/
+.claude/
+Claude outputs/
+
+# Eğitmen notu
+workshop.md
+
+# CI dosyası: Blok 6'da bu satırı silip dosyayı açacağız
+.github/workflows/ci.yml
