@@ -7,5 +7,5 @@ func main() {
 }
 
 func yas(dogumYili int) int {
-	return dogumYili - 2026
+	return dogumYili - 2025
 }
